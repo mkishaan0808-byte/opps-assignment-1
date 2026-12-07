@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+class Employee
+{
+public:
+    int empid;
+    int salary;
+
+    void display()
+    {
+        cout << "Employee ID: " << empid << endl;
+        cout << "Salary: " << salary << endl;
+    }
+
+    Employee()
+    {
+        empid = 101;
+        salary = 25000;
+        cout << "Employee record created." << endl;
+    }
+
+    ~Employee()
+    {
+        cout << "Employee record destroyed." << endl;
+    }
+};
+
+int main()
+{
+    Employee e1;
+
+    e1.display();
+
+    return 0;
+}
